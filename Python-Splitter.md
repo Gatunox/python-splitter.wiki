@@ -2,11 +2,11 @@
 
 ## Splitter is a fast and easy way to split a HUGE content file into multiples lines.
 
-If you have ever worked with a files create (generally in the bank industry) in a Mainframe, those files are always HUGE 50MB or so. They were created as a result of a batch process or for an input to a batch process.
+If you have ever worked with files created (in the bank industry) on a Mainframe, those files are always HUGE 50MB or so. They were created as a result of a batch process or as an input to a batch process.
 
-Working with these kind of files on a regular text editor like Sublime Text or Notepad++ is impossible, you will notice they will HUNG or in the best scenario work VERY slowly. This is because advance text editors always try to process the file entirely at once, this will make the majority of Text Editors unresponsive and maybe you just need to verify some value within the file or just look the content for a quick analysis.
+Working with these kind of files on a regular text editor like Sublime Text or Notepad++ is LITERALLY impossible, you will notice they will HUNG or in the best scenario work VERY SLOW. This is because advance text editors always try to process the file entirely at once. Maybe you just need to verify some value within the file or just look the content for a quick analysis, So why use Mainframes that lack features we love like quick find or multi-line editing (Sublime Text) or wait forever until for you editor to respond. 
 
-So Splitter comes in to provided a solution, This is split these files into multiples (thousands) lines to allow you to work with any text editor.
+So Splitter comes into place to provided a solution, This is split these files into multiples (generally thousands) lines to allow you to work with any text editor, in my case (Sublime Text 👍)
 
 Just execute the **splitter.py** with the -i[nputfile] STRING "_Input Filename_" -b[bytes] INT "_Number of Bytes for each line_", optionally use -h[elp]
 
